@@ -1,10 +1,12 @@
-🎨 Karuka
-
-An E-Commerce Platform for Local Artisans
+<div align="center">🎨 KARUKA
 
 Connecting Hands, Creating Opportunities.
 
----
+An E-Commerce Platform for Local Artisans & Handmade Products
+
+Empowering local craftsmanship through digital commerce.
+
+</div>---
 
 📖 About the Project
 
@@ -87,7 +89,7 @@ Team Members:
 
 🚀 Project Status
 
-🚧 Currently Under Development
+<escape>🚧</escape> Currently Under Development
 
 This project is being developed as part of our college academic curriculum. Features and functionalities will be implemented progressively.
 
@@ -101,7 +103,7 @@ Through Karuka, we aim to build a bridge between traditional craftsmanship and t
 
 ---
 
-<div align="center">🎨 Karuka
+<div align="center">🎨 KARUKA
 
 Connecting Hands, Creating Opportunities.
 
