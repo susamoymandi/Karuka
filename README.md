@@ -105,6 +105,5 @@ Through Karuka, we aim to build a bridge between traditional craftsmanship and t
 
 Connecting Hands, Creating Opportunities.
 
-Developed with ❤️ as a BCA College Group Project.
 
 </div>
