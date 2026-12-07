@@ -1,16 +1,24 @@
-🎨 Karuka – An E-Commerce Platform for Local Artisans
+🎨 Karuka
 
-Karuka is a college group project focused on creating an e-commerce platform that empowers local artisans, small-scale craft makers, and traditional handicraft sellers by providing them with an online marketplace to showcase and sell their handmade products.
+An E-Commerce Platform for Local Artisans
+
+Connecting Hands, Creating Opportunities.
+
+---
 
 📖 About the Project
 
-Across many parts of India, talented local artisans create beautiful handmade products, traditional crafts, and decorative items. However, many of them depend primarily on seasonal fairs, festivals, and local markets to sell their creations.
+Karuka is a college group project focused on developing an e-commerce platform that empowers local artisans, small-scale craft makers, and traditional handicraft sellers.
+
+The platform aims to provide an online marketplace where artisans can showcase and sell their handmade products, reach a wider audience, and generate income throughout the year.
+
+Across many parts of India, talented artisans create beautiful handmade products, traditional crafts, and decorative items. However, many of them depend primarily on seasonal fairs, festivals, and local markets to sell their creations.
 
 For example, artisans in Santiniketan often get opportunities to sell their handmade products during events like Basanta Utsav (Dol Utsav) and other cultural festivals. Outside these occasions, finding customers and generating a consistent income can become difficult.
 
-Karuka aims to solve this problem by providing artisans with a digital marketplace where they can sell their handmade products throughout the year, reach more customers, and create better income opportunities.
+Karuka aims to bridge this gap by connecting local creators with customers through a digital marketplace, promoting traditional craftsmanship and supporting small-scale artisans.
 
-Our goal is to connect local creators with customers while promoting traditional craftsmanship and supporting small-scale artisans.
+---
 
 🎯 Project Objectives
 
@@ -20,9 +28,11 @@ Our goal is to connect local creators with customers while promoting traditional
 - Help small-scale creators reach a wider customer base.
 - Create opportunities for more consistent income throughout the year.
 
+---
+
 ✨ Planned Features
 
-🛍️ Buyer
+🛍️ 1. Buyer Module
 
 - User Registration & Login
 - Browse Products
@@ -32,7 +42,7 @@ Our goal is to connect local creators with customers while promoting traditional
 - Online Payment
 - Track Orders
 
-🏪 Seller
+🏪 2. Seller Module
 
 - Seller Registration & Login
 - Add New Products
@@ -40,12 +50,14 @@ Our goal is to connect local creators with customers while promoting traditional
 - Manage Customer Orders
 - Update Order Status
 
-🛡️ Admin
+🛡️ 3. Admin Module
 
 - Manage Buyers and Sellers
 - Manage Products
 - Monitor Orders
 - Manage Platform Activities
+
+---
 
 💻 Technologies Used
 
@@ -58,21 +70,27 @@ JavaScript| Frontend Interactivity
 PHP| Backend Development
 MySQL| Database Management
 
+---
+
 👨‍💻 Project Team
 
 This project is collaboratively developed by four BCA students.
 
-Name| Role
-Susamoy Mandi| Team Member
-Kuntal Manna| Team Member
-Subhayu Sasmal| Team Member
-Sumit Samanta| Team Member
+#| Team Member| Role
+1| Susamoy Mandi| Team Member
+2| Kuntal Manna| Team Member
+3| Subhayu Sasmal| Team Member
+4| Sumit Samanta| Team Member
+
+---
 
 🚀 Project Status
 
-<escape>🚧</escape> Currently Under Development
+🚧 Currently Under Development
 
 This project is being developed as part of our college academic curriculum. Features and functionalities will be implemented progressively.
+
+---
 
 🌱 Our Vision
 
@@ -82,6 +100,10 @@ Through Karuka, we aim to build a bridge between traditional craftsmanship and t
 
 ---
 
-Karuka – Connecting Hands, Creating Opportunities.
+<div align="center">🎨 Karuka
+
+Connecting Hands, Creating Opportunities.
 
 Developed with ❤️ as a BCA College Group Project.
+
+</div>
