@@ -76,11 +76,12 @@ MySQL| Database Management
 
 This project is collaboratively developed by four BCA students.
 
-#| Team Member| Role
-1| Susamoy Mandi| Team Member
-2| Kuntal Manna| Team Member
-3| Subhayu Sasmal| Team Member
-4| Sumit Samanta| Team Member
+Team Members:
+
+1. Susamoy Mandi
+2. Kuntal Manna
+3. Subhayu Sasmal
+4. Sumit Samanta
 
 ---
 
