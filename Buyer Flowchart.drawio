@@ -93,6 +93,22 @@
         <mxCell id="12KEnNgtYZ0N4dM9iEkh-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Add ro Cart" vertex="1">
           <mxGeometry height="60" width="120" x="354" y="1228" as="geometry" />
         </mxCell>
+        <mxCell id="12KEnNgtYZ0N4dM9iEkh-33" edge="1" parent="1" source="12KEnNgtYZ0N4dM9iEkh-28" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="12KEnNgtYZ0N4dM9iEkh-32">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="12KEnNgtYZ0N4dM9iEkh-35" connectable="0" parent="12KEnNgtYZ0N4dM9iEkh-33" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="NO" vertex="1">
+          <mxGeometry relative="1" x="-0.1069" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="12KEnNgtYZ0N4dM9iEkh-34" edge="1" parent="1" source="12KEnNgtYZ0N4dM9iEkh-28" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="12KEnNgtYZ0N4dM9iEkh-31">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="12KEnNgtYZ0N4dM9iEkh-36" connectable="0" parent="12KEnNgtYZ0N4dM9iEkh-34" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="YES" vertex="1">
+          <mxGeometry relative="1" x="-0.1492" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
         <mxCell id="12KEnNgtYZ0N4dM9iEkh-28" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;strokeColor=#E8C36A;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#FFF6E0;" value="Modify" vertex="1">
           <mxGeometry height="118" width="120" x="354" y="1370" as="geometry" />
         </mxCell>
@@ -101,6 +117,12 @@
             <mxPoint x="220" y="1400" as="sourcePoint" />
             <mxPoint x="270" y="1350" as="targetPoint" />
           </mxGeometry>
+        </mxCell>
+        <mxCell id="12KEnNgtYZ0N4dM9iEkh-31" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Connect to Customer" vertex="1">
+          <mxGeometry height="60" width="120" x="474" y="1540" as="geometry" />
+        </mxCell>
+        <mxCell id="12KEnNgtYZ0N4dM9iEkh-32" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="BUY" vertex="1">
+          <mxGeometry height="60" width="120" x="234" y="1540" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
